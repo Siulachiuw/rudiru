@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Portfolio — Academic Bio • Music • Art • Cooking</title>
+  <meta name="description" content="Personal portfolio featuring academic biography, music, artworks, and projects." />
+
+  <!-- Good default rendering + faster font rendering -->
+  <meta name="color-scheme" content="light dark" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- System fonts by default; no external font dependency needed -->
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Go to Home">
+        <span class="brand-mark" aria-hidden="true">✶</span>
+        <span class="brand-text">Your Name</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        data-nav-toggle
+      >
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#bio">Bio</a></li>
+          <li><a class="nav-link" href="#music">Music</a></li>
+          <li><a class="nav-link" href="#artworks">Artworks</a></li>
+          <li><a class="nav-link" href="#cooking">Cooking</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a class="button button-solid" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="kicker">Academic • Musician • Artist • Maker</p>
+          <h1 class="hero-title">
+            Hi, I’m <span class="accent">Your Name</span> — I build ideas across research, sound, and visuals.
+          </h1>
+          <p class="hero-subtitle">
+            This portfolio highlights my academic biography, selected music and artworks, and a few other projects (including cooking).
+            I’m open to collaborations and future opportunities.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-solid" href="#projects">Explore Projects</a>
+            <a class="button button-ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <ul class="quick-facts" aria-label="Key highlights">
+            <li class="fact"><span class="fact-dot" aria-hidden="true"></span> Research & writing</li>
+            <li class="fact"><span class="fact-dot" aria-hidden="true"></span> Live + studio music</li>
+            <li class="fact"><span class="fact-dot" aria-hidden="true"></span> Visual & mixed media</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-label="Profile highlight">
+          <!-- Replace with your own image in /assets/images/ -->
+          <div class="avatar" role="img" aria-label="Portrait placeholder"></div>
+
+          <div class="hero-card-body">
+            <h2 class="hero-card-title">Contact</h2>
+            <p class="muted">
+              For collaborations, jobs, or press: reach out anytime.
+            </p>
+
+            <dl class="contact-list">
+              <div class="contact-item">
+                <dt>Email</dt>
+                <dd><a href="mailto:you@example.com">you@example.com</a></dd>
+              </div>
+              <div class="contact-item">
+                <dt>Location</dt>
+                <dd>Berlin, DE</dd>
+              </div>
+              <div class="contact-item">
+                <dt>Links</dt>
+                <dd class="contact-links">
+                  <a href="#" rel="noreferrer">GitHub</a>
+                  <a href="#" rel="noreferrer">SoundCloud</a>
+                  <a href="#" rel="noreferrer">Instagram</a>
+                </dd>
+              </div>
+            </dl>
+
+            <a class="button button-solid button-wide" href="#contact">Send a message</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container" id="projects">
+        <div class="section-head">
+          <h2 class="section-title">Selected highlights</h2>
+          <p class="section-subtitle">A quick overview—scroll down for full sections.</p>
+        </div>
+
+        <div class="cards-grid" data-animate>
+          <article class="card">
+            <h3 class="card-title">Academic</h3>
+            <p class="card-text">Thesis work, research interests, publications, and talks.</p>
+            <a class="card-link" href="#bio">Read bio →</a>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Music</h3>
+            <p class="card-text">Selected tracks, performances, and influences.</p>
+            <a class="card-link" href="#music">Listen →</a>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Artworks</h3>
+            <p class="card-text">Visual pieces across media—series and experiments.</p>
+            <a class="card-link" href="#artworks">View gallery →</a>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Cooking</h3>
+            <p class="card-text">Recipes, documentation, and creative food projects.</p>
+            <a class="card-link" href="#cooking">See recipes →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIO -->
+    <section id="bio" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Bio</h2>
+          <p class="section-subtitle">Academic biography and research interests.</p>
+        </div>
+
+        <div class="two-col" data-animate>
+          <div class="panel">
+            <h3 class="panel-title">About</h3>
+            <p>
+              Write a concise academic biography here—your background, current focus, and what you care about.
+              Keep it skimmable and concrete.
+            </p>
+
+            <h4 class="panel-subtitle">Research interests</h4>
+            <ul class="bullets">
+              <li>Spatial cognition, working memory, mental transformations</li>
+              <li>Music processing, rhythm, prosody, cognitive skills</li>
+              <li>Experimental design, analysis workflows</li>
+            </ul>
+
+            <div class="chips" aria-label="Skills tags">
+              <span class="chip">MATLAB</span>
+              <span class="chip">Psychtoolbox</span>
+              <span class="chip">SPSS</span>
+              <span class="chip">Research writing</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">Timeline</h3>
+
+            <ol class="timeline" aria-label="Timeline">
+              <li class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <p class="timeline-title">2025 — Bachelor thesis</p>
+                  <p class="muted">Short description of your thesis topic, methods, and key outcomes.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <p class="timeline-title">2024 — Projects & collaborations</p>
+                  <p class="muted">List a lab project, publication draft, talk, or collaboration.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <p class="timeline-title">Earlier — Foundations</p>
+                  <p class="muted">Education, training, or relevant roles.</p>
+                </div>
+              </li>
+            </ol>
+
+            <a class="button button-ghost" href="#contact">Request CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MUSIC -->
+    <section id="music" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Music</h2>
+          <p class="section-subtitle">Tracks, performances, and sound explorations.</p>
+        </div>
+
+        <div class="media-grid" data-animate>
+          <article class="media-card">
+            <div class="media-thumb" aria-hidden="true">♫</div>
+            <div class="media-body">
+              <h3 class="media-title">Track / Project Title</h3>
+              <p class="muted">One sentence: style, concept, or context (e.g., live set, studio piece).</p>
+              <div class="media-actions">
+                <a class="button button-solid" href="#" rel="noreferrer">Listen</a>
+                <a class="button button-ghost" href="#" rel="noreferrer">Notes</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-thumb" aria-hidden="true">♪</div>
+            <div class="media-body">
+              <h3 class="media-title">Performance / Release</h3>
+              <p class="muted">Add links to platforms (SoundCloud, Bandcamp, YouTube).</p>
+              <div class="media-actions">
+                <a class="button button-solid" href="#" rel="noreferrer">Watch</a>
+                <a class="button button-ghost" href="#" rel="noreferrer">Setlist</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-thumb" aria-hidden="true">⟡</div>
+            <div class="media-body">
+              <h3 class="media-title">Process</h3>
+              <p class="muted">Briefly describe tools, influences, and how you work.</p>
+              <div class="media-actions">
+                <a class="button button-ghost" href="#contact">Collaborate</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTWORKS -->
+    <section id="artworks" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Artworks</h2>
+          <p class="section-subtitle">A small gallery—swap placeholders with your images.</p>
+        </div>
+
+        <div class="gallery" data-animate>
+          <!-- Replace backgrounds with actual images in CSS or use <img> tags -->
+          <figure class="gallery-item">
+            <div class="gallery-img" data-img="1" role="img" aria-label="Artwork placeholder 1"></div>
+            <figcaption class="gallery-cap">
+              <p class="gallery-title">Artwork Title</p>
+              <p class="muted">Medium • Year</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img" data-img="2" role="img" aria-label="Artwork placeholder 2"></div>
+            <figcaption class="gallery-cap">
+              <p class="gallery-title">Artwork Title</p>
+              <p class="muted">Medium • Year</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img" data-img="3" role="img" aria-label="Artwork placeholder 3"></div>
+            <figcaption class="gallery-cap">
+              <p class="gallery-title">Artwork Title</p>
+              <p class="muted">Medium • Year</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img" data-img="4" role="img" aria-label="Artwork placeholder 4"></div>
+            <figcaption class="gallery-cap">
+              <p class="gallery-title">Artwork Title</p>
+              <p class="muted">Medium • Year</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img" data-img="5" role="img" aria-label="Artwork placeholder 5"></div>
+            <figcaption class="gallery-cap">
+              <p class="gallery-title">Artwork Title</p>
+              <p class="muted">Medium • Year</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img" data-img="6" role="img" aria-label="Artwork placeholder 6"></div>
+            <figcaption class="gallery-cap">
+              <p class="gallery-title">Artwork Title</p>
+              <p class="muted">Medium • Year</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- COOKING -->
+    <section id="cooking" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Cooking</h2>
+          <p class="section-subtitle">Recipes and small food projects—simple, warm, and documented.</p>
+        </div>
+
+        <div class="accordion" data-animate>
+          <article class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Recipe: Golden Lentil Stew</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <div class="accordion-content">
+                <p class="muted">A cozy, weeknight-friendly stew with warm spices.</p>
+                <ul class="bullets">
+                  <li>Ingredients: lentils, onion, garlic, carrots, cumin, turmeric, lemon</li>
+                  <li>Method: sauté → simmer → finish with lemon + herbs</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Recipe: Honey-Roasted Vegetables</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <div class="accordion-content">
+                <p class="muted">Crisp edges, warm sweetness—works great with tahini.</p>
+                <ul class="bullets">
+                  <li>Ingredients: seasonal veg, honey, olive oil, salt, pepper</li>
+                  <li>Method: coat → roast high heat → finish with herbs</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Project: Cookbook Zine</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <div class="accordion-content">
+                <p class="muted">
+                  Document recipes as a design project: photos, notes, iterations, and a small printed zine.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">Send a message—this form includes basic validation.</p>
+        </div>
+
+        <div class="contact-grid" data-animate>
+          <form class="form" novalidate data-contact-form>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required minlength="2" />
+              <p class="field-hint" data-error-for="name" aria-live="polite"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+              <p class="field-hint" data-error-for="email" aria-live="polite"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+              <p class="field-hint" data-error-for="message" aria-live="polite"></p>
+            </div>
+
+            <button class="button button-solid" type="submit">Send message</button>
+            <p class="form-status muted" role="status" aria-live="polite" data-form-status></p>
+          </form>
+
+          <aside class="panel">
+            <h3 class="panel-title">Quick links</h3>
+            <p class="muted">Add your CV, press kit, or link hub here.</p>
+
+            <div class="link-list">
+              <a class="link-row" href="#" rel="noreferrer">
+                <span>Download CV</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="link-row" href="#" rel="noreferrer">
+                <span>Music press kit</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="link-row" href="#" rel="noreferrer">
+                <span>Artwork portfolio PDF</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="divider" role="separator" aria-hidden="true"></div>
+
+            <p class="muted">
+              Prefer email? <a href="mailto:you@example.com">you@example.com</a>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span data-year></span> Your Name. All rights reserved.</p>
+      <a class="back-to-top" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
+
